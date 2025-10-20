@@ -1,0 +1,11 @@
+# Clock input (12 MHz crystal)
+set_io clk 20
+
+# LED Matrix WS2812B data pins
+set_io _48b 36
+set_io _45a 37
+
+# Switch inputs
+set_io SW 38
+set_io BOOT 9
+

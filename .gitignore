@@ -1,0 +1,10 @@
+# FPGA build artifacts
+*.json
+*.asc
+*.bin
+*.vcd
+top_sim
+
+# Simulation artifacts
+simulation/output/game_of_life_tb
+simulation/output/*.vcd
